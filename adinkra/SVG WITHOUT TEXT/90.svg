@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+  <g id="Layer_1-2" data-name="Layer 1">
+    <path id="_90" data-name="90" d="m225,0v75L150,0h75Zm-75,0l-75,75h75V0Zm150,0l-75,75h75V0ZM0,0l75,75V0H0Zm150,150l-75-75v75h75Zm0,0l75-75h-75v75ZM0,75v75l75-75H0Zm300,75l-75-75v75h75Zm-150,0l75,75v-75h-75Zm0,0l-75,75h75v-75Zm150,75v-75l-75,75h75ZM0,150l75,75v-75H0Zm75,150h75l-75-75v75Zm75,0l75-75h-75v75Zm-150,0l75-75H0v75Zm300,0l-75-75v75h75Z"/>
+  </g>
+</svg>

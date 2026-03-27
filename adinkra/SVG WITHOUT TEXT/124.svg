@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 300">
+  <defs>
+    <style>
+      .cls-1 {
+        fill-rule: evenodd;
+      }
+    </style>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <path id="_124" data-name="124" class="cls-1" d="m195,120h120v60h-120v-60ZM210,0v30h105v90h45V0h-150Zm0,270v30h150v-120h-45v90h-105ZM150,30V0H0v120h45V30h105ZM0,270v30h150v-30H45v-90H0v90Zm45-90h120v-60H45v60Z"/>
+  </g>
+</svg>
